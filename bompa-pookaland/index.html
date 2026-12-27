@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bompa Pookaland: Hold My Castle!</title>
+<meta name="description" content="Build your castle block by block, stuff it with soldiers, and send the little idiots to knock down somebody else&#39;s. A silly single-player castle builder for PC.">
+<link rel="canonical" href="https://bukkbeek.github.io/bompa-pookaland/">
+<meta name="theme-color" content="#221d21">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bompa Pookaland">
+<meta property="og:title" content="Bompa Pookaland: Hold My Castle!">
+<meta property="og:description" content="Build your castle block by block, stuff it with soldiers, and send the little idiots to knock down somebody else&#39;s. A silly single-player castle builder for PC.">
+<meta property="og:url" content="https://bukkbeek.github.io/bompa-pookaland/">
+<meta property="og:image" content="https://bukkbeek.github.io/bompa-pookaland/assets/img/link_preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Bompa Pookaland logo beside a king with a mug and a worried sheep on a catapult">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon/icon_192.png">
+<link rel="apple-touch-icon" href="assets/icon/icon_180.png">
+<link rel="preload" href="assets/fonts/jaro.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/novaflat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/vertical.webp" as="image" media="(max-width: 1000px)">
+<link rel="preload" href="assets/img/hero.webp" as="image" media="(min-width: 1000.1px)">
+<link rel="stylesheet" href="assets/css/site.css">
+<script defer src="assets/js/config.js"></script>
+<script defer src="assets/js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<nav class="bar" aria-label="Site">
+  <a class="home" href="./" aria-current="page"><img src="assets/icon/nav.webp" alt="" width="44" height="44"><span>Bompa Pookaland</span></a>
+  <a href="press/">Press kit</a>
+  <a href="privacy/">Privacy</a>
+</nav>
+
+<main id="main">
+<header class="hero">
+  <div>
+    <h1><img src="assets/img/logo.webp" srcset="assets/img/logo_s.webp 800w, assets/img/logo.webp 1200w" sizes="(max-width: 1000px) min(420px, 80vw), min(560px, 44vw)" alt="Bompa Pookaland: Hold My Castle!" width="1200" height="790" fetchpriority="high"></h1>
+    <p>Build your castle block by block, stuff it with soldiers, and send the little idiots to knock down somebody else’s.</p>
+    <div class="row">
+      <a class="btn" data-steam="Wishlist on Steam" aria-disabled="true">Coming to Steam</a>
+      <a class="btn dark" href="#trailer" data-needs-trailer hidden>Watch the trailer</a>
+      <a class="btn dark" href="#army">Meet the army</a>
+    </div>
+  </div>
+</header>
+
+<section class="keep tiles" style="--bg:var(--ink)">
+  <div class="wrap story">
+    <article class="beat">
+      <div class="film"><video data-clip="assets/clips/lookout" poster="assets/clips/lookout_s.webp" width="1280" height="720" muted loop playsinline preload="none" aria-label="An archer on a wooden watchtower jumps with fright as an enormous undead army arrives. His sheep watches"></video></div>
+      <div><h2>The undead are coming.</h2><p>A bored archer and his sheep are the first to notice.</p></div>
+    </article>
+    <article class="beat">
+      <div class="film"><video data-clip="assets/clips/gag_news" poster="assets/clips/gag_news_s.webp" width="1280" height="720" muted loop playsinline preload="none" aria-label="The archer tells the King the news on a castle roof. The King has a drink"></video></div>
+      <div><h2>The King has a plan.</h2><p>He hears the news, finishes his drink and thinks very hard.</p></div>
+    </article>
+    <article class="beat">
+      <div class="film"><video data-clip="assets/clips/gag_hold" poster="assets/clips/gag_hold_s.webp" width="1280" height="720" muted loop playsinline preload="none" aria-label="The King hands over the castle and leaves. The archer and the sheep stare at the camera"></video></div>
+      <div><h2>The plan is you.</h2><p>He leaves the archer in charge of the castle. That was the whole plan.</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="keep" id="sheep" aria-labelledby="sheep-title">
+  <div class="wrap">
+    <h2 id="sheep-title">The sheep did not ask to be here</h2>
+    <p>Two armies, one field, and somebody standing in the middle of it.</p>
+    <div class="film"><video data-clip="assets/clips/gag_sheep" poster="assets/clips/gag_sheep_s.webp" width="1280" height="720" muted loop playsinline preload="none" aria-label="A sheep stands between a red army and an undead army, looks at one, looks at the other, and then both charge"></video></div>
+  </div>
+</section>
+
+<section class="keep" id="army" aria-labelledby="army-title">
+  <div class="wrap">
+    <h2 id="army-title">Meet your brave army</h2>
+    <div class="army-stage">
+      <img class="army-pic" src="assets/units/red/catapult.webp" alt="Yeetapult" width="720" height="720">
+      <div>
+        <div aria-live="polite">
+        <p class="army-kind">Siege</p>
+        <h3 class="army-name">Yeetapult</h3>
+        <p class="army-line">Hurls rocks at walls from far away.</p>
+        </div>
+        <label class="switch"><input type="checkbox" id="undead" role="switch"> Make them undead</label>
+        <ul class="army-list"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="keep tiles" style="--bg:var(--ink)">
+  <div class="wrap">
+    <div class="duo">
+      <article>
+        <div class="film"><video data-clip="assets/clips/timelapse" poster="assets/clips/timelapse_s.webp" width="1280" height="720" muted loop playsinline preload="none" aria-label="A castle builds itself block by block, from bare ground to red roofs"></video></div>
+        <h2>Build it</h2>
+        <p>Walls, towers, gates, stairs, roofs and bridges snap together block by block. Put archers in the windows, catapults on the towers and the King on his throne.</p>
+      </article>
+      <article>
+        <div class="film"><video data-clip="assets/clips/great_wall" poster="assets/clips/great_wall_s.webp" width="1280" height="720" muted loop playsinline preload="none" aria-label="Boulders hit a huge castle wall and the middle of it falls down"></video></div>
+        <h2>Break it</h2>
+        <p>Boulders throw knights across the field. Fire spreads. Knock out the bottom of a tower and the rest comes down, with everyone still on it.</p>
+      </article>
+    </div>
+    <div class="inside">
+      <h2>What’s inside</h2>
+      <ul>
+        <li>24 undead castles to beat, from a tiny fort to fortresses with hundreds of defenders</li>
+        <li>New random undead castles whenever you want another fight</li>
+        <li>A sandbox with unlimited gold, and land you can shape yourself</li>
+        <li>Your own building pieces: make a tower once, use it again and again</li>
+        <li>Steam Workshop: share your castles and pieces, and play everyone else’s</li>
+        <li>Armies that march by themselves, while you plant flags and point</li>
+        <li>Sheep</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="keep" id="cards" style="--bg:var(--plum)" aria-labelledby="cards-title">
+  <div class="wrap deal">
+    <div>
+      <h2 id="cards-title">Your castle fits in a picture</h2>
+      <p>Every castle can be saved as a picture card with the whole castle hidden inside it. Send the file to a friend and they can fight your castle on their own PC. Or put it on the Steam Workshop and let everyone have a go.</p>
+      <button class="btn" id="deal" type="button">Show me another</button>
+      <p class="small">The cards here are only for looking at. The ones your game makes are for fighting.</p>
+    </div>
+    <div id="hand">
+      <img class="card" data-at="0" style="--i:0" src="assets/cards/castle_oops.webp" alt="Castle Oops" width="560" height="840" loading="lazy">
+      <img class="card" data-at="1" style="--i:1" src="assets/cards/moat_point.webp" alt="Moat Point" width="560" height="840" loading="lazy">
+      <img class="card" data-at="2" style="--i:2" src="assets/cards/cheese_tower.webp" alt="Cheese Tower" width="560" height="840" loading="lazy">
+      <img class="card" data-at="3" style="--i:3" src="assets/cards/not_a_trap.webp" alt="Not a Trap" width="560" height="840" loading="lazy">
+      <img class="card" src="assets/cards/fort_wobble.webp" alt="Fort Wobble" width="560" height="840" loading="lazy">
+      <img class="card" data-src="assets/cards/grumblekeep.webp" alt="Grumblekeep" width="560" height="840">
+      <img class="card" data-src="assets/cards/totally_safe.webp" alt="Totally Safe" width="560" height="840">
+      <img class="card" data-src="assets/cards/mouldy_keep.webp" alt="Mouldy Keep" width="560" height="840">
+      <img class="card" data-src="assets/cards/bonkingham.webp" alt="Bonkingham" width="560" height="840">
+      <img class="card" data-src="assets/cards/fort_maybe.webp" alt="Fort Maybe" width="560" height="840">
+      <img class="card" data-src="assets/cards/soggy_towers.webp" alt="Soggy Towers" width="560" height="840">
+      <img class="card" data-src="assets/cards/muddle_manor.webp" alt="Muddle Manor" width="560" height="840">
+    </div>
+  </div>
+</section>
+
+<section class="keep tiles trailer" id="trailer" style="--bg:var(--ink)" data-needs-trailer hidden>
+  <div class="wrap">
+    <h2>The trailer</h2>
+    <div class="screen"><button type="button" data-trailer aria-label="Play the trailer. This loads a video from YouTube"><span class="btn">Play the trailer</span></button></div>
+    <p class="small" style="margin:14px auto 0">Playing it loads the video from YouTube.</p>
+  </div>
+</section>
+
+<section class="keep" id="end">
+  <h2>Bompa together. Pooka forever.</h2>
+  <p>Hold his castle. He is busy.</p>
+  <div class="row"><a class="btn" data-steam="Wishlist on Steam" aria-disabled="true">Coming to Steam</a><a class="btn dark" href="press/">Press kit</a></div>
+  <img class="family" src="assets/img/family.webp" srcset="assets/img/family_s.webp 1000w, assets/img/family.webp 2000w" sizes="(max-width: 1100px) 92vw, 1100px" alt="A framed family portrait: the King, his guards, his villagers, a mule and a sheep, all squeezed in and all worried" width="2000" height="1103" loading="lazy">
+</section>
+</main>
+<footer>
+  <p>Made by Jude (bukkbeek).</p>
+  <a href="press/">Press kit</a>
+  <a href="privacy/">Privacy</a>
+  <a data-contact href="https://bukkbeek.github.io/#contact">Contact</a>
+  <a href="https://bukkbeek.github.io/">Portfolio</a>
+  <a href="https://www.youtube.com/@bukkbeek">YouTube</a>
+  <a href="https://bsky.app/profile/bukkbeek.github.io">Bluesky</a>
+</footer>
+</body>
+</html>

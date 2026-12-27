@@ -1,0 +1,61 @@
+BOMPA POOKALAND: HOLD MY CASTLE!
+Press factsheet
+
+Developer:      Jude (bukkbeek), a solo developer
+Release date:   To be announced
+Price:          To be announced
+Platform:       PC, on Steam
+Players:        Single-player. Castles are shared on the Steam Workshop
+Languages:      English and Sinhala, plus ten AI translations: Simplified Chinese,
+                Traditional Chinese, Japanese, Korean, Russian, Polish, German, French,
+                Spanish and Brazilian Portuguese
+Genre:          Castle building, strategy
+Made with:      Godot Engine and Blender
+Website:        https://bukkbeek.github.io/bompa-pookaland/
+Press contact:  bukkbeek3d@gmail.com
+
+
+IN ONE SENTENCE
+
+Build your castle block by block, stuff it with soldiers, and send the little idiots to knock down somebody else's.
+
+
+IN ONE PARAGRAPH
+
+Bompa Pookaland: Hold My Castle! is a silly single-player castle builder where everything you build goes to war. Stack up a fortress, cram it with knights, archers, wizards and catapults, then march on the undead and smash their throne. Your soldiers fight by themselves. You just plant a flag and point them at trouble. Boulders send knights flying, and towers come down with everyone still on them. Proud of your castle? Share it on the Steam Workshop, or send it to a friend as a picture card, and let them try to knock it down.
+
+
+MAIN FEATURES
+
+- Build a castle block by block: walls, towers, gates, stairs, roofs and bridges
+- Raise an army of foot soldiers, cavalry, siege machines and support, wizards included
+- Break it all: walls crumble, fire spreads, and towers fall when their support goes
+- Beat 24 undead castles, from a tiny fort to fortresses with hundreds of defenders, plus endless random ones
+- Share castles on the Steam Workshop and fight everyone else's, or swap them with friends as picture cards
+- Sandbox mode with unlimited gold and land you can shape
+- Make your own building pieces, use them again and share them
+- Sheep
+
+
+THE STORY SO FAR
+
+The undead are coming. A bored archer and his sheep are the first to notice. The King hears the news, finishes his drink, comes up with a plan, and leaves the archer in charge of the castle. That was the whole plan.
+
+
+ABOUT THE DEVELOPER
+
+Bompa Pookaland is made by Jude (bukkbeek). The game's art is made in Blender.
+
+
+CREDITS
+
+Design and direction: Jude. The game systems, some visual effects, shaders and other technical work were made with the help of Claude AI, built on Jude's fundamentals and direction.
+Trailer music: Jacques Offenbach, "Infernal Galop". CC0 recording, courtesy of Musopen.
+Sounds: most sound effects synthesized with Claude AI, with a few CC0 recordings from Pixabay.
+Game art: made in Blender by Jude. Some interface graphics were made by scripts written with the help of Claude AI.
+
+
+USING THE PICTURES AND TRAILER
+
+You may use the pictures and trailer in this kit in articles, videos and streams about the game.
+Videos and streams of the game are welcome, and may be monetised.
