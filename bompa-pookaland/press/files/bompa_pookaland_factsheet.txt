@@ -44,18 +44,26 @@ The undead are coming. A bored archer and his sheep are the first to notice. The
 
 ABOUT THE DEVELOPER
 
-Bompa Pookaland is made by Jude (bukkbeek). The game's art is made in Blender.
+Bompa Pookaland is made by Jude (bukkbeek), a stylized 3D artist from Sri Lanka, living in Canada, and the creator of the EffectBlocks (3D effects) and NatureBlocks packs for Godot.
+
+The game is Jude's love letter to Godot, Blender and game development. Jude has loved strategy games like Age of Empires since childhood, and spent hours building castles in Cataclismo, the game's biggest inspiration.
+
+"If your life is already chaos and you'd like a different kind, try holding someone else's castle. The crown is very heavy. Or not."
+- Jude
 
 
 CREDITS
 
-Design and direction: Jude. The game systems, some visual effects, shaders and other technical work were made with the help of Claude AI, built on Jude's fundamentals and direction.
+Design and direction: Jude.
+3D models: made by hand in Blender by Jude.
+No AI image, art or music generators were used. No artist's work was given to an AI to copy or imitate.
+Sounds: most are synthesized by code written with the help of Claude AI. The coins, deaths and horse are recordings from Pixabay, free to use under its licence.
+Interface graphics and visual effects: most are made by code written with the help of Claude AI.
+Game systems, shaders and other technical work: made with the help of Claude AI, built on Jude's fundamentals and direction.
 Trailer music: Jacques Offenbach, "Infernal Galop". CC0 recording, courtesy of Musopen.
-Sounds: most sound effects synthesized with Claude AI, with a few CC0 recordings from Pixabay.
-Game art: made in Blender by Jude. Some interface graphics were made by scripts written with the help of Claude AI.
 
 
 USING THE PICTURES AND TRAILER
 
 You may use the pictures and trailer in this kit in articles, videos and streams about the game.
-Videos and streams of the game are welcome, and may be monetised.
+Videos and streams of the game are welcome and encouraged, and may be monetised.
