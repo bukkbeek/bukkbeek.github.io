@@ -22,7 +22,7 @@ Build your castle block by block, stuff it with soldiers, and send the little id
 
 IN ONE PARAGRAPH
 
-You build a medieval castle brick by brick, stuff it with knights and put a catapult somewhere stupid. Then the undead turn up and it all falls down with everyone still on it. The sheep saw this coming. Nobody listened. Bompa Pookaland: Hold My Castle! is a single-player castle builder and real-time strategy game for PC, made by one developer. Smash the undead's throne before they smash yours, then share your castle on the Steam Workshop, or send it to a friend as a picture card, and let them try to knock it down.
+You build a medieval castle block by block, stuff it with knights and put a catapult somewhere stupid. Then the undead turn up and it all falls down with everyone still on it. The sheep saw this coming. Nobody listened. Bompa Pookaland: Hold My Castle! is a single-player castle builder and real-time strategy game for PC, made by one developer. Smash the undead's throne before they smash yours, then share your castle on the Steam Workshop, or send it to a friend as a picture card, and let them try to knock it down.
 
 
 MAIN FEATURES
@@ -59,7 +59,7 @@ Design and direction: Jude.
 No AI image, art or music generators (diffusion or similar models) were used to create this game. No artist's work was given to an AI to copy or imitate.
 Sounds: most are synthesized by code written with the help of Claude AI. The coins, deaths and horse are recordings from Pixabay, free to use under its licence.
 Interface graphics and visual effects: most are made by code written with the help of Claude AI.
-Game systems, shaders and other technical work: made with the help of Claude AI, built on Jude's fundamentals and direction.
+Game systems, shaders and other technical work: made with the help of Claude AI, under Jude's direction.
 Languages: English and Sinhala by Jude. The other ten are AI translations, and the game asks you before turning one on.
 Trailer: all gameplay footage captured in-game. Compositions, scene alignments and video editing were done with the help of Claude AI.
 Trailer music: Jacques Offenbach, "Infernal Galop". CC0 recording, courtesy of Musopen.
