@@ -22,7 +22,7 @@ Build your castle block by block, stuff it with soldiers, and send the little id
 
 IN ONE PARAGRAPH
 
-Bompa Pookaland: Hold My Castle! is a silly single-player castle builder where everything you build goes to war. Stack up a fortress, cram it with knights, archers, wizards and catapults, then march on the undead and smash their throne. Your soldiers fight by themselves. You just plant a flag and point them at trouble. Boulders send knights flying, and towers come down with everyone still on them. Proud of your castle? Share it on the Steam Workshop, or send it to a friend as a picture card, and let them try to knock it down.
+You build a medieval castle brick by brick, stuff it with knights and put a catapult somewhere stupid. Then the undead turn up and it all falls down with everyone still on it. The sheep saw this coming. Nobody listened. Bompa Pookaland: Hold My Castle! is a single-player castle builder and real-time strategy game for PC, made by one developer. Smash the undead's throne before they smash yours, then share your castle on the Steam Workshop, or send it to a friend as a picture card, and let them try to knock it down.
 
 
 MAIN FEATURES
