@@ -61,7 +61,7 @@ a:hover { color: var(--cream); }
 .hero > div { position: relative; z-index: 2; width: min(560px, 44vw); display: grid; gap: 26px; }
 .hero h1 img { width: 100%; }
 .hero p { font-size: clamp(1.15rem, 1.7vw, 1.4rem); line-height: 1.45; max-width: 30ch; }
-.hero .genre { font-size: 1.1rem; color: var(--gold); }
+.hero .genre { font-size: 1rem; max-width: none; color: #fff; }
 
 @media (min-width: 1300px) { .hero { background-position-x: 49%; } }
 @media (min-width: 1700px) { .hero { background-position-x: 40%; } }
