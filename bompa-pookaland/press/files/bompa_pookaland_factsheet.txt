@@ -60,7 +60,7 @@ No AI image, art or music generators (diffusion or similar models) were used to 
 Sounds: most are synthesized by code written with the help of Claude AI. The coins, deaths and horse are recordings from Pixabay, free to use under its licence.
 Interface graphics and visual effects: most are made by code written with the help of Claude AI.
 Game systems, shaders and other technical work: made with the help of Claude AI, built on Jude's fundamentals and direction.
-Languages: English and Sinhala by Jude, some of the English with the help of Claude AI. The other ten are AI translations, and the game asks you before turning one on.
+Languages: English and Sinhala by Jude. The other ten are AI translations, and the game asks you before turning one on.
 Trailer: all gameplay footage captured in-game. Compositions, scene alignments and video editing were done with the help of Claude AI.
 Trailer music: Jacques Offenbach, "Infernal Galop". CC0 recording, courtesy of Musopen.
 
