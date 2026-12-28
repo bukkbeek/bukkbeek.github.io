@@ -134,8 +134,8 @@ a:hover { color: var(--cream); }
 #end .btn:not(.dark) { background: var(--red); color: var(--cream); } #end .btn:not(.dark, [aria-disabled]):hover { background: var(--ink); }
 .family { width: min(1100px, 100%); margin: 48px auto 0; padding-bottom: 72px; }
 
-footer { background: #171316; color: var(--soft); padding: 34px var(--pad); display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: center; font-size: 1rem; }
-footer p { margin-right: auto; } footer a { color: var(--cream); padding: 6px 0; }
+footer { background: #171316; color: var(--soft); padding: 34px var(--pad); display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: flex-start; font-size: 1rem; }
+footer p { margin-right: auto; padding: 6px 0; } footer ul { list-style: none; margin: 0; padding: 0; } footer a { display: block; color: var(--cream); padding: 6px 0; }
 
 /* Plain pages: press kit and privacy */
 .page-head { padding: 140px var(--pad) 110px; background-color: var(--red); position: relative; }
@@ -193,6 +193,6 @@ footer p { margin-right: auto; } footer a { color: var(--cream); padding: 6px 0;
   .bar .home span { display: none; }
   .facts dt { padding-right: 20px; }
   .shots { grid-template-columns: 1fr 1fr; gap: 12px; } .shots span { flex-direction: column; gap: 0; padding: 9px 10px; line-height: 1.35; } .shots small { font-size: .9rem; }
-  footer { gap: 2px 24px; } footer p { width: 100%; margin-bottom: 8px; }
+  footer p { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
