@@ -62,55 +62,13 @@
   /* ---------- The army ---------- */
   const army = $('#army');
   if (army) {
-    // Names and lines are the game's own.
-    const units = [
-      ['swordsman', 'Stabby', 'Swordsman', 'Stabs your enemies.'],
-      ['pikeman', 'Pokey', 'Pikeman', 'Holds the line with a long pike.'],
-      ['archer', 'Shooty', 'Archer', 'Shoots arrows from afar.'],
-      ['knight', 'Tin Bompa', 'Knight', 'A strong tin bompa.'],
-      ['mountedswordsman', 'Gallop Stabby', 'Cavalry', 'You knew him long ago.'],
-      ['mountedpikeman', 'Gallop Pokey', 'Cavalry', 'Good as a last option.'],
-      ['lancer', 'Lancer', 'Cavalry', 'Charges like dust, vanishes in seconds.'],
-      ['catapult', 'Yeetapult', 'Siege', 'Hurls rocks at walls from far away.'],
-      ['ballista', 'Ballista', 'Siege', 'Fires huge bolts over long range.'],
-      ['flamethrower', 'Tosta', 'Siege', 'Burns everything in front of it.'],
-      ['ram', 'Ram', 'Siege', 'Batters gates and walls.'],
-      ['wizard', 'Wizard', 'Support', 'Heals nearby soldiers and turns an enemy to your side.'],
-      ['flagbearer', 'Wiggler', 'Support', 'Speeds up the attacks of nearby soldiers.'],
-      ['shieldbearer', 'Shieldbearer', 'Support', 'Walks in front and soaks up blows.'],
-      ['torchbearer', 'Torchbearer', 'Support', 'Lights the arrows of nearby archers.'],
-      ['builder', 'Bonkitect', 'Support', 'Wanders about and builds siege machines in battle.'],
-      ['farmer', 'Croppler', 'Worker', 'Tries to grow turnips from mud.'],
-      ['villager', 'Villager', 'Worker', 'Works for the King, but does nothing.'],
-      ['merchant', 'Deal Bompa', 'Worker', 'He knows everything.'],
-      ['king', 'King', 'Management', 'The great leader of the kingdom.'],
-      ['sheep', 'Sheep', 'Sheep', 'Did not ask to be here.'],
-    ];
-    const list = $('.army-list', army), pic = $('.army-pic', army), swap = $('#undead');
-    const name = $('.army-name', army), kind = $('.army-kind', army), line = $('.army-line', army);
-    let now = 7;
+    const swap = $('#undead'), stage = $('.army-stage', army);
     const show = () => {
-      const [id, n, k, l] = units[now];
-      const dead = swap.checked;
-      army.classList.toggle('is-undead', dead);
-      pic.src = `assets/units/${dead ? 'undead' : 'red'}/${id}.webp`;
-      pic.alt = `${n}${dead ? ', undead, with glowing red eyes' : ''}`;
-      name.textContent = n; kind.textContent = k;
-      line.textContent = l;
-      if (!calm) pic.animate([{ transform: 'scale(.86,1.1) translateY(-6%)' }, { transform: 'scale(1.07,.93)' }, { transform: 'none' }], { duration: 340, easing: 'ease-out' });
-      $$('button', list).forEach((b, i) => {
-        b.setAttribute('aria-pressed', i === now);
-        $('img', b).src = `assets/units/thumbs/${dead ? 'undead' : 'red'}/${units[i][0]}.webp`;
-      });
+      army.classList.toggle('is-undead', swap.checked);
+      if (!calm) stage.animate([{ transform: 'scale(.95,1.06)' }, { transform: 'scale(1.02,.97)' }, { transform: 'none' }], { duration: 340, easing: 'ease-out' });
     };
-    units.forEach(([id, n], i) => {
-      const li = document.createElement('li');
-      li.innerHTML = `<button type="button" title="${n}"><img src="assets/units/thumbs/red/${id}.webp" alt="${n}" width="160" height="160" loading="lazy"></button>`;
-      li.firstChild.addEventListener('click', () => { now = i; show(); });
-      list.append(li);
-    });
     swap.addEventListener('change', show);
-    show();
+    if (swap.checked) show();   // some browsers remember the switch after a reload
   }
 
   /* ---------- The hand of castle cards ---------- */
