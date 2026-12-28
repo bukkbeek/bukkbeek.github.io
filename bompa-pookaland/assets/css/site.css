@@ -83,10 +83,23 @@ a:hover { color: var(--cream); }
 #army { --bg: #b8433a; transition: background-color .3s; background-image: repeating-conic-gradient(from 4deg at 47% 64%, #0000 0 9deg, #00000014 9deg 18deg); overflow-x: clip; }
 #army.is-undead { --bg: #3a3247; }
 /* Both armies stand on the same spot, and the switch picks which one shows */
-.army-stage { margin-top: clamp(28px, 4vw, 48px); display: grid; transform-origin: 50% 95%; }
+.army-stage { margin-top: clamp(28px, 4vw, 48px); display: grid; transform-origin: 50% 95%; isolation: isolate; }
 .army-stage img { grid-area: 1 / 1; width: 100%; }
 .army-undead, .is-undead .army-red { visibility: hidden; } .is-undead .army-undead { visibility: visible; }
 #army .switch { margin-top: 26px; }
+/* Firelight over both pictures: three toothed steps of glow, and sparks that site.js adds */
+.army-fire { grid-area: 1 / 1; width: 100%; height: auto; overflow: visible; pointer-events: none; }
+.army-glow { mix-blend-mode: color-dodge; }   /* lights the art up and leaves the dark parts dark */
+.army-fire polygon { fill: #ff8a2b; fill-opacity: .2; animation: turn 50s linear infinite; }
+.army-fire polygon:nth-of-type(2) { fill-opacity: .2; animation-direction: reverse; animation-duration: 38s; }
+.army-fire polygon:nth-of-type(3) { fill: #ffa53a; fill-opacity: .24; animation-duration: 26s; }
+.army-fire rect { opacity: 0; animation: spark var(--t) linear var(--d) infinite; }
+.army-fire:not(.is-seen) * { animation-play-state: paused; }
+@keyframes turn { to { transform: rotate(1turn); } }
+@keyframes spark {
+  0% { transform: translate(var(--x), 10px) rotate(0); opacity: 0; } 12% { opacity: 1; } 60% { opacity: .9; }
+  100% { transform: translate(calc(var(--x) + var(--drift)), var(--rise)) rotate(200deg) scale(.3); opacity: 0; }
+}
 .switch { display: inline-flex; align-items: center; gap: 14px; cursor: pointer; font-size: 1.15rem; }
 .switch input { appearance: none; width: 68px; height: 36px; margin: 0; background: var(--ink); position: relative; cursor: pointer; flex: none; }
 .switch input::after { content: ''; position: absolute; left: 5px; top: 5px; width: 26px; height: 26px; background: var(--cream); transition: transform .15s; }

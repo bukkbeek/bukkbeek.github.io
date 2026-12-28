@@ -68,6 +68,26 @@
       if (!calm) stage.animate([{ transform: 'scale(.95,1.06)' }, { transform: 'scale(1.02,.97)' }, { transform: 'none' }], { duration: 340, easing: 'ease-out' });
     };
     swap.addEventListener('change', show);
+
+    // Amber sparks drift up from the torches and the flamethrower while they are on screen.
+    const glow = $('.army-glow', army), pick = (a, b) => a + Math.random() * (b - a);
+    if (!calm && 'IntersectionObserver' in window) {
+      const sparks = glow.cloneNode();
+      sparks.classList.remove('army-glow');
+      $$('.flame', glow).forEach((g) => {
+        const f = g.cloneNode();
+        for (let i = 0; i < 12; i++) {
+          const s = document.createElementNS('http://www.w3.org/2000/svg', 'rect'), w = pick(5, 10), t = pick(1.8, 3.6);
+          s.setAttribute('x', -w / 2); s.setAttribute('y', -w / 2); s.setAttribute('width', w); s.setAttribute('height', w);
+          s.setAttribute('fill', ['#ffb52e', '#ffd257', '#ff8f2b'][i % 3]);
+          s.style.cssText = `--x:${pick(-20, 20)}px;--drift:${pick(-45, 45)}px;--rise:${pick(-170, -80)}px;--t:${t}s;--d:${-pick(0, t)}s`;
+          f.append(s);
+        }
+        sparks.append(f);
+      });
+      glow.after(sparks);
+      new IntersectionObserver(([e]) => [glow, sparks].forEach((l) => l.classList.toggle('is-seen', e.isIntersecting))).observe(glow);
+    }
     if (swap.checked) show();   // some browsers remember the switch after a reload
   }
 
